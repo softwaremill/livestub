@@ -7,7 +7,7 @@ import sbt.Def
 val compileDocumentation: TaskKey[Unit] = taskKey[Unit]("Compiles documentation throwing away its output")
 
 val http4sVersion = "0.23.28"
-val circeVersion = "0.14.4"
+val circeVersion = "0.14.12"
 val circeYamlVersion = "0.14.2"
 val tapirVersion = "1.1.2"
 val sttpClientVersion = "3.10.1"
